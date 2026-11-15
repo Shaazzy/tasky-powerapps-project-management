@@ -1,0 +1,26 @@
+
+/*
+TASKY - POWER FX NAMED FORMULAS
+Location: App.Formulas
+
+NOTE:
+This is a reference implementation based on the Tasky
+theme discussed during development.
+
+Compare property names with the actual Canvas App
+before replacing or importing any formulas.
+*/
+
+MyTheme = {
+    Primary: ColorValue("#5B3FD4"),
+    PrimaryHover: ColorValue("#6D52E8"),
+    PrimarySelected: ColorValue("#7C5CFA"),
+    PrimaryDark: ColorValue("#4529B5"),
+
+    Background: ColorValue("#F6F8FB"),
+    Surface: ColorValue("#FFFFFF"),
+    Border: ColorValue("#E5E7EB"),
+
+    TextPrimary: ColorValue("#1F2937"),
+    TextSecondary: ColorValue("#6B7280")
+};

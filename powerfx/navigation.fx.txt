@@ -1,0 +1,25 @@
+
+/*
+TASKY - NAVIGATION DOCUMENTATION
+
+Screens:
+- scrHome
+- scrProjects
+- scrTasks
+
+Reusable Component:
+- LeftNav
+
+Named Formula:
+- MenuItems
+
+Formula inventory to capture from Power Apps:
+
+1. LeftNav.Items or equivalent custom property
+2. Navigation gallery Items
+3. Navigation control OnSelect
+4. Selected menu item styling
+5. Icon Image properties
+6. Screen navigation formulas
+
+*/
